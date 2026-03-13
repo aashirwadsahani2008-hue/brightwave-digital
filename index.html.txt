@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BrightWave Digital - Helping Businesses Grow Online with SEO, PPC, Social Media Marketing, and Web Development. Get Free Consultation Today!">
+    <meta name="keywords" content="digital marketing, SEO, PPC, social media marketing, web development, Delhi, India">
+    <meta name="author" content="BrightWave Digital">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="BrightWave Digital - Digital Marketing Agency">
+    <meta property="og:description" content="Helping Businesses Grow Online with proven digital marketing strategies.">
+    <meta property="og:image" content="images/og-image.jpg">
+    <meta property="og:url" content="https://brightwavedigital.com">
+    
+    <title>BrightWave Digital | Helping Businesses Grow Online</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#" class="logo">
+                    <i class="fas fa-wave-square"></i>
+                    <span>BrightWave<span class="gradient-text">Digital</span></span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <div class="nav-cta">
+                    <a href="#contact" class="btn btn-primary">Get Free Consultation</a>
+                </div>
+                
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    #1 Digital Marketing Agency in Delhi
+                </div>
+                <h1 class="hero-title">
+                    Helping Businesses <span class="gradient-text">Grow Online</span>
+                </h1>
+                <p class="hero-description">
+                    We craft data-driven digital marketing strategies that deliver real results. 
+                    From SEO to PPC, we help your business reach new heights in the digital world.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-lg">
+                        <i class="fas fa-calendar-check"></i> Get Free Consultation
+                    </a>
+                    <a href="#portfolio" class="btn btn-outline btn-lg">
+                        <i class="fas fa-play-circle"></i> View Our Work
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="500">500+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="1000">1000+</span>
+                        <span class="stat-label">Projects Done</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="98">98%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <i class="fas fa-chart-line"></i>
+                    <span>+250% ROI</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-users"></i>
+                    <span>500+ Clients</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-trophy"></i>
+                    <span>Top Rated</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">What We <span class="gradient-text">Offer</span></h2>
+                <p class="section-description">
+                    Comprehensive digital marketing solutions tailored to your business needs
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- SEO Service -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="service-title">Search Engine Optimization</h3>
+                    <p class="service-description">
+                        Improve your website's visibility on search engines and drive organic traffic with our proven SEO strategies.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Keyword Research & Analysis</li>
+                        <li><i class="fas fa-check"></i> On-Page & Off-Page SEO</li>
+                        <li><i class="fas fa-check"></i> Technical SEO Audit</li>
+                        <li><i class="fas fa-check"></i> Link Building</li>
+                    </ul>
+                    <a href="#contact" class="service-cta">
+                        Get Started <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Social Media Marketing -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3 class="service-title">Social Media Marketing</h3>
+                    <p class="service-description">
+                        Build your brand presence and engage with your audience across all major social media platforms.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Content Strategy & Creation</li>
+                        <li><i class="fas fa-check"></i> Community Management</li>
+                        <li><i class="fas fa-check"></i> Paid Social Campaigns</li>
+                        <li><i class="fas fa-check"></i> Analytics & Reporting</li>
+                    </ul>
+                    <a href="#contact" class="service-cta">
+                        Get Started <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Google Ads / PPC -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="service-title">Google Ads / PPC</h3>
+                    <p class="service-description">
+                        Maximize your ROI with targeted pay-per-click campaigns that drive qualified leads to your business.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Google Ads Management</li>
+                        <li><i class="fas fa-check"></i> Facebook & Instagram Ads</li>
+                        <li><i class="fas fa-check"></i> Conversion Rate Optimization</li>
+                        <li><i class="fas fa-check"></i> A/B Testing</li>
+                    </ul>
+                    <a href="#contact" class="service-cta">
+                        Get Started <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Website Design -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="service-title">Website Design & Development</h3>
+                    <p class="service-description">
+                        Create stunning, responsive websites that convert visitors into customers with modern design and technology.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Custom Web Design</li>
+                        <li><i class="fas fa-check"></i> E-commerce Development</li>
+                        <li><i class="fas fa-check"></i> Mobile-First Approach</li>
+                        <li><i class="fas fa-check"></i> SEO-Friendly Code</li>
+                    </ul>
+                    <a href="#contact" class="service-cta">
+                        Get Started <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Content Marketing -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3 class="service-title">Content Marketing</h3>
+                    <p class="service-description">
+                        Engage your audience with compelling content that establishes your brand authority and drives conversions.
+                    </p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Blog Writing & Strategy</li>
+                        <li><i class="fas fa-check"></i> Video Content Creation</li>
+                        <li><i class="fas fa-check"></i> Email Marketing Campaigns</li>
+                        <li><i class="fas fa-check"></i> Content Distribution</li>
+                    </ul>
+                    <a href="#contact" class="service-cta">
+                        Get Started <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2 class="section-title">What Makes Us <span class="gradient-text">Different</span></h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Proven Results</h3>
+                    <p>Trackable metrics and transparent reporting that show real business growth</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <h3>Expert Team</h3>
+                    <p>Certified professionals with years of experience in digital marketing</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Flexible packages tailored to your budget and business needs</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated support team available round the clock for your queries</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Case Studies Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Work</span>
+                <h2 class="section-title">Recent <span class="gradient-text">Case Studies</span></h2>
+                <p class="section-description">
+                    See how we've helped businesses achieve their digital marketing goals
+                </p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop" alt="Restaurant Marketing Campaign" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <a href="#contact" class="btn btn-primary">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Restaurant Marketing</span>
+                        <h3 class="portfolio-title">Local Restaurant Campaign</h3>
+                        <div class="portfolio-metrics">
+                            <div class="metric">
+                                <span class="metric-value">+350%</span>
+                                <span class="metric-label">Website Traffic</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">+280%</span>
+                                <span class="metric-label">Online Orders</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=600&fit=crop" alt="Real Estate Lead Generation" loading="lazy">
+                        <div class="portfolio-overlay">
+                            <a href="#contact" class="btn btn-primary">View Case Study</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-category">Real Estate</span>
+                        <h3 class="portfolio-title">Lead Generation Campaign</h3>
+                        <div class="portfolio-metrics">
+                            <div class="metric">
+                                <span class="metric-value">+500+</span>
+                                <span class="metric-label">Qualified Leads</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">-40%</span>
+                                <span class="metric-label">Cost Per Lead</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="https://images.unsplash.com/photo-155
